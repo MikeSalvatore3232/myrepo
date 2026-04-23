@@ -7,3 +7,6 @@ print (datetime.now())
 
 #print home directory path
 print (os.environ['HOME'])
+
+#some addition changes
+print ("additional information")
